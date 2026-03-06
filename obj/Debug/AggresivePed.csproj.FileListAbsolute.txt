@@ -1,0 +1,9 @@
+C:\Users\2001a\source\repos\AggresivePed\AggresivePed\bin\Debug\AggresivePed.dll
+C:\Users\2001a\source\repos\AggresivePed\AggresivePed\bin\Debug\AggresivePed.pdb
+C:\Users\2001a\source\repos\AggresivePed\AggresivePed\bin\Debug\ScriptHookVDotNet3.dll
+C:\Users\2001a\source\repos\AggresivePed\AggresivePed\bin\Debug\ScriptHookVDotNet3.xml
+C:\Users\2001a\source\repos\AggresivePed\AggresivePed\obj\Debug\AggresivePed.csproj.AssemblyReference.cache
+C:\Users\2001a\source\repos\AggresivePed\AggresivePed\obj\Debug\AggresivePed.csproj.CoreCompileInputs.cache
+C:\Users\2001a\source\repos\AggresivePed\AggresivePed\obj\Debug\Aggresiv.FF96A6F9.Up2Date
+C:\Users\2001a\source\repos\AggresivePed\AggresivePed\obj\Debug\AggresivePed.dll
+C:\Users\2001a\source\repos\AggresivePed\AggresivePed\obj\Debug\AggresivePed.pdb
